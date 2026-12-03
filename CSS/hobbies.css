@@ -1,0 +1,97 @@
+.intro-box {
+    max-width: 700px;
+    min-height: 100px;
+    line-height: 1.25;
+    font-size: larger;
+    padding: 25px;
+    column-span: 2;
+    column-count: 1;
+    text-align: left;
+    align-items: start;
+}
+
+
+.intro-box h1 {
+    margin-top: 0;
+    font-size: 75px;
+}
+
+.intro-box p {
+    font-size: clamp(20px, 2vw, 24px);
+}
+
+.list {
+    display: flex;
+    align-items: top;
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.Media {
+    max-width: 100px;
+    min-height: 500px;
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.Media video {
+    max-width: 200px;
+    min-height: 100px;
+  
+}
+
+.homebtn img:hover {
+    transform: scale(1.05);
+}
+
+.btnHome img {
+    position: fixed;
+    bottom: 20px;
+    right: 500px;
+    width: 100px;
+    height: auto;
+}
+
+.btnLax img {
+    position: fixed;
+    bottom: 20px;
+    right: 375px;
+    width: 100px;
+    height: 50;
+    height: auto;
+    border-radius: 16px;
+}
+
+.btnAbout img {
+    position: fixed;
+    bottom: 20px;
+    right: 250px;
+    width: 100px;
+    height: 100;
+    height: auto;
+    border-radius: 16px;
+}
+
+.btnFuture img {
+    position: fixed;
+    bottom: 20px;
+    right: 125px;
+    width: 100px;
+    height: 50;
+    height: auto;
+    border-radius: 16px;
+}
+
+.Poke-Table {
+    width: auto;
+    border-collapse: collapse;
+    border-spacing: 0;
+    background: linear-gradient(to bottom, red 15%,  white 75%);
+    color: black;
+}
+
+.Poke-Table th, .Poke-Table td {
+    border: 1px solid #000000;
+    padding: 4px 8px;
+    text-align: left;
+}
